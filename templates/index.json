@@ -1,0 +1,26 @@
+{
+  "sections": {
+    "section1": {
+      "type": "home-hero",
+      "settings": {}
+    },
+    "section2": {
+      "type": "featured-bunny",
+      "settings": {}
+    },
+    "section3": {
+      "type": "bunny-story",
+      "settings": {}
+    },
+    "section4": {
+      "type": "bunny-faq",
+      "settings": {}
+    }
+  },
+  "order": [
+    "section1",
+    "section2",
+    "section3",
+    "section4"
+  ]
+}

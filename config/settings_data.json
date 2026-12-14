@@ -1,0 +1,15 @@
+{
+  "current": {
+    "festive": true,
+    "festive_message": "A little Christmas magic, a whole lot of cute!",
+    "ink": "#54283E",
+    "rose": "#A52E60",
+    "blush": "#FCE4EE",
+    "lavender": "#E9DEF8",
+    "cream": "#FFF9F3",
+    "dynamic_checkout": false
+  },
+  "presets": {
+    "BunBoppi Festive": {}
+  }
+}
