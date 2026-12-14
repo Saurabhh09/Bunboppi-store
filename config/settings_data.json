@@ -1,5 +1,16 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
 {
   "current": {
+    "hero_product": "led-bunny-earmuffs-light-up-your-winter",
+    "dynamic_checkout": false,
     "festive": true,
     "festive_message": "A little Christmas magic, a whole lot of cute!",
     "ink": "#54283E",
@@ -7,7 +18,17 @@
     "blush": "#FCE4EE",
     "lavender": "#E9DEF8",
     "cream": "#FFF9F3",
-    "dynamic_checkout": false
+    "sections": {
+      "header": {
+        "type": "header",
+        "settings": {}
+      },
+      "footer": {
+        "type": "footer",
+        "settings": {}
+      }
+    },
+    "content_for_index": []
   },
   "presets": {
     "BunBoppi Festive": {}
